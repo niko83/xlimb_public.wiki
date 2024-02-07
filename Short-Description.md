@@ -1,5 +1,8 @@
 Welcome to the xlimb_public wiki!
 
+# Temporary immortality
+![image](https://github.com/niko83/xlimb_public/assets/1732577/b01bb6bd-6c2b-4636-8964-fd5b4494ef0e)
+
 # Bonuses
 ### Health
 ![image](https://github.com/niko83/xlimb_public/assets/1732577/cdc25c5b-5ba5-43f5-942f-80e91703a4af) +15
@@ -11,7 +14,5 @@ Welcome to the xlimb_public wiki!
 ![image](https://github.com/niko83/xlimb_public/assets/1732577/62eacd20-8f8b-44ed-8877-2f3bd21c748b)
 
 
-### Temporary immortality
-![image](https://github.com/niko83/xlimb_public/assets/1732577/b01bb6bd-6c2b-4636-8964-fd5b4494ef0e)
 
 
