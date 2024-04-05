@@ -1,6 +1,6 @@
 Welcome to the xlimb_public wiki!
 
-# Temporary immortality (временное безсмертие) 
+# Temporary immortality (временное бессмертие) 
 ![image](https://github.com/niko83/xlimb_public/assets/1732577/b01bb6bd-6c2b-4636-8964-fd5b4494ef0e)
 
 # Bonuses
